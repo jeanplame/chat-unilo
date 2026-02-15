@@ -1,0 +1,91 @@
+:root {
+    --brand: #0d6efd;
+    --brand-dark: #0a58ca;
+    --bg-soft: #f4f7fb;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg-soft);
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-card {
+    border-radius: 1rem;
+}
+
+.auth-intro {
+    background: linear-gradient(160deg, var(--brand), var(--brand-dark));
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--brand);
+}
+
+.chat-page {
+    min-height: 100vh;
+}
+
+.chat-layout {
+    min-height: calc(100vh - 120px);
+}
+
+.conversation-list {
+    max-height: calc(100vh - 220px);
+    overflow-y: auto;
+}
+
+.conversation-item.active {
+    background: rgba(13, 110, 253, 0.1);
+    color: #1d2433;
+    border-left: 3px solid var(--brand);
+}
+
+.chat-card {
+    height: calc(100vh - 140px);
+}
+
+.chat-messages {
+    background: #f7f9fc;
+    overflow-y: auto;
+}
+
+.message-bubble {
+    max-width: 75%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.8rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.message-bubble p {
+    word-break: break-word;
+}
+
+.message-bubble small {
+    opacity: 0.7;
+}
+
+.message-bubble.mine {
+    background: #dbeafe;
+}
+
+.message-bubble.theirs {
+    background: #ffffff;
+}
+
+@media (max-width: 991px) {
+    .chat-card,
+    .chat-layout {
+        height: auto;
+        min-height: auto;
+    }
+
+    .conversation-list {
+        max-height: 300px;
+    }
+}
